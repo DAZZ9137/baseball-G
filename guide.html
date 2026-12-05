@@ -361,4 +361,4 @@ ifthrow:{title:'내야 송구 백업',tip:'⚾ 공이 움직이면 <b>공 없는
 {t:'송구가 빠져도 백업이 막으면 타자주자는 1루에 멈춘다',ball:[214,176],hi:['RF','C'],pos:{RF:[226,150],C:[226,200]},arrows:[[[122,124],[214,176],'ball']],note:'백업 없으면 → 2루, 3루까지'}]}};
 {const root=document.getElementById('sit'),ch=document.getElementById('sitChips');const show=k=>{ch.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));const s=SIT[k];document.getElementById('sitTitle').textContent=s.title;document.getElementById('sitTip').innerHTML=s.tip||'';document.getElementById('sitTip').hidden=!s.tip;player(root,document.getElementById('fSit'),document.getElementById('sitSteps'),s.steps)};
  ch.innerHTML=Object.entries(SIT).map(([k,s])=>`<button data-k="${k}">${s.title}${s.steps.length>1?'':' ·'}</button>`).join('');ch.querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.k));show('gap')}
-</script></body></html>
+</script><div id="appver" style="text-align:center;font-size:11.5px;color:var(--sub,#7a867e);opacity:.85;padding:18px 12px calc(16px + env(safe-area-inset-bottom));letter-spacing:.02em">v2.1.0 (2026-12-05) · Data 2026-12-04</div></body></html>
